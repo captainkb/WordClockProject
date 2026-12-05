@@ -15,6 +15,8 @@ The CAD Models are made by yours truly, it is humanly imperfect 😊 - a feature
 Disclaimer though:
 At the beginning, I did in fact try to use chatgpt to create the CAD files because I wanted to just build the SW myself. after a few prompting iterations, the assembly looked credible enough to print. To my own demise, I did not review the CAD files in fusion 360 and trusted the AI blindly because hey I thought I was specific enough with my prompts. After some 10 hours printing the parts, the result was very flimsy and I thought this beats the fun of having everything done for me.
 
+That being said, the plan is to include a markdown file to let agents help other agents / people / whoever or whatever for whatever reason needs the project to better understand it.
+
 Expectations on the project:
 ----------------------------
 This is a hobby project and this repo is a bit of documentation fun and a bit of a guide through of everything that might go wrong. 

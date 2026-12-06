@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wordclock-project-captainkb"
+version = "0.1.0"
+description = "Python utilities for the word clock project"
+
+[tool.setuptools.packages.find]
+where = ["src"]

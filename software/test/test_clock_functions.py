@@ -1,4 +1,13 @@
-from wordclock.clock_functions import words_for_time
+from wordclock.clock_functions import ClockSequence, words_for_time
+from wordclock.led_control import REPEAT_INTERVAL_MS, WORD_PULSE_MS
+
+
+def ticks_add(now, delay):
+    return now + delay
+
+
+def ticks_diff(now, deadline):
+    return now - deadline
 
 # test specs:
 # test the time to words conversion
@@ -38,3 +47,29 @@ class TestTimeToWordsEdgeCases:
 
         # Test case 4: 12:30 PM
         assert words_for_time(12, 30) == ["IT", "IS", "HALF", "PAST", "TWELVE", "PM"]
+
+
+class TestClockSequence:
+    def test_emits_words_then_phrase_and_repeats(self):
+        sequence = ClockSequence()
+        words = ["IT", "IS", "ONE"]
+
+        assert sequence.step(words, 0, ticks_add, ticks_diff) == ("word", "IT")
+        assert sequence.step(words, WORD_PULSE_MS - 1, ticks_add, ticks_diff) is None
+        assert sequence.step(words, WORD_PULSE_MS, ticks_add, ticks_diff) == ("word", "IS")
+        assert sequence.step(words, WORD_PULSE_MS * 2, ticks_add, ticks_diff) == ("word", "ONE")
+        assert sequence.step(words, WORD_PULSE_MS * 3, ticks_add, ticks_diff) == ("phrase", words)
+
+        repeat_at = REPEAT_INTERVAL_MS
+        assert sequence.step(words, repeat_at, ticks_add, ticks_diff) is None
+        assert sequence.step(words, repeat_at, ticks_add, ticks_diff) == ("word", "IT")
+
+    def test_changed_words_restart_the_sequence(self):
+        sequence = ClockSequence()
+        sequence.step(["IT", "IS", "ONE"], 0, ticks_add, ticks_diff)
+
+        assert sequence.step(["IT", "IS", "TWO"], WORD_PULSE_MS, ticks_add, ticks_diff) == (
+            "word",
+            "IT",
+        )
+        assert sequence.sequence_index == 1

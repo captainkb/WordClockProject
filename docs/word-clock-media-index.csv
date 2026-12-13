@@ -1,0 +1,19 @@
+source_file,publication_asset,visible_content,milestone_assignment,date_evidence
+3FDCD881-885D-4CAD-90FC-77306CA12B55.jpeg,early-led-carrier.jpg,Green LED carrier with mounted strips and temporary wiring,6–8 Nov: early LED prototype (related evidence),Visual match only; exact date unknown
+IMG_2059.jpeg,first-led-carrier.jpg,Green carrier with partly mounted LED strips,6–8 Nov: early LED prototype (related evidence),Visual match and filename sequence; exact date unknown
+5DFDE9A9-D819-476F-9DB6-746C06F5DDAA.jpeg,housing-cad.jpg,Fusion 360 housing section analysis; screen shows Sun 22 Nov,22 Nov: CAD design,Visible screen date; year inferred from context
+IMG_2067.jpeg,first-housing-fit-a.jpg,"Green carrier seated inside black housing, without LED strips on visible face",26 Nov: first housing assembly,Visual match and filename sequence; exact date unknown
+IMG_2068.jpeg,first-housing-fit-b.jpg,Alternate view of first housing and green carrier,26 Nov: first housing assembly,Visual match and filename sequence; exact date unknown
+IMG_2065.jpeg,first-housing-wiring.jpg,"Black housing with controller, RTC module and temporary wiring",1 Dec: electronics integration review,Visual match and filename sequence; exact date unknown; possibly earlier
+IMG_2089.jpeg,electronics-fit-a.jpg,First housing electronics and mounting points,1 Dec: electronics integration review,Visual match and filename sequence; exact date unknown
+IMG_2090.jpeg,electronics-fit-b.jpg,Alternate view of first housing electronics,1 Dec: electronics integration review,Visual match and filename sequence; exact date unknown
+IMG_2091.jpeg,controller-detail.jpg,Controller and RTC wiring detail,1 Dec: electronics integration review,Visual match and filename sequence; exact date unknown
+IMG_2092.jpeg,rtc-detail.jpg,RTC module and wiring detail,1 Dec: electronics integration review,Visual match and filename sequence; exact date unknown
+IMG_2162.jpeg,carrier-comparison-a.jpg,Green LED carrier beside revised red carrier,11 Dec: second prototype,Visual match and filename sequence; exact date unknown
+IMG_2163.jpeg,carrier-comparison-b.jpg,Alternate comparison of green and red carriers,11 Dec: second prototype,Visual match and filename sequence; exact date unknown
+IMG_2184.jpeg,second-housing-wiring-a.jpg,Red housing with controller and temporary wiring,12 Dec: second-prototype integration/testing,Visual match and adjacent video numbering; exact date unknown
+IMG_2185.jpeg,second-housing-wiring-b.jpg,Alternate view of revised housing electronics,12 Dec: second-prototype integration/testing,Visual match and adjacent video numbering; exact date unknown
+IMG_2188.jpeg,second-faceplate.jpg,Red letter faceplate during testing,12 Dec: second-prototype integration/testing,Visual match and adjacent video numbering; exact date unknown
+IMG_2190.jpeg,illuminated-faceplate.jpg,Powered red faceplate with illuminated characters,12 Dec: second-prototype integration/testing,Visual match and adjacent video numbering; exact date unknown
+IMG_2186.mov,led-test-video-frame.jpg,LED matrix during powered test (video still),12 Dec: second-prototype integration/testing,Apple QuickTime capture metadata: 2026-12-12 13:23:27 +01:00
+IMG_2187.mov,faceplate-test-video-frame.jpg,Red faceplate during test (video still),12 Dec: second-prototype integration/testing,Apple QuickTime capture metadata: 2026-12-12 13:23:45 +01:00

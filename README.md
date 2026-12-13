@@ -25,3 +25,8 @@ I am also well aware of my skills and their limitations, my background in mechan
 
 If you stumble upon this rep and have some improvements or suggestions, im always happy to get some feedback and see also how creative the community can get
 
+## Project milestones
+
+![English Word Clock project milestones](docs/images/word-clock-milestones-illustrated.png)
+
+[Development log and photographic evidence](docs/word-clock-milestones.md)

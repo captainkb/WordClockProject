@@ -30,3 +30,17 @@ If you stumble upon this rep and have some improvements or suggestions, im alway
 ![English Word Clock project milestones](docs/images/word-clock-milestones-illustrated.png)
 
 [Development log and photographic evidence](docs/word-clock-milestones.md)
+
+## Electronics wiring overview
+
+![English Word Clock electronics connection overview](docs/images/english-word-clock-wiring-overview.png)
+
+*This is a wiring overview, not a formal electrical schematic. Some routing is inferred from visible wiring in prototype photos.*
+
+## Bill of Materials
+
+The BOM reflects the current prototype and will evolve
+throughout the development process.
+
+- [Bill of Materials](docs/word-clock-bom-v2.md)
+- [Download BOM as CSV](docs/word-clock-bom-v2.csv)

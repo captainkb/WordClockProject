@@ -1,0 +1,20 @@
+﻿ID,Category,Component,Quantity,Unit,Specification,Status,Notes
+EL-01,Electronics,ESP32 development board,1,pc,ESP32; exact board variant TBD,Confirmed,Microcontroller; GPIO18 drives LED data.
+EL-02,Electronics,DS3231 RTC module,1,pc,3.3 V supply; I2C,Confirmed,SCL GPIO22; SDA GPIO21; SQW usage TBD.
+EL-03,Electronics,Custom passive distribution board,1,assembly,Hand-soldered pin headers / interconnections,Confirmed,Separate +5 V and GND rails; LED data interconnection. No level shifter or regulator. Includes header material.
+EL-04,Electronics,Series resistor,1,pc,220 Ω; power rating and tolerance TBD,Confirmed,In series from GPIO18 to first WS2812B DIN; not a pull-down or level shifter.
+EL-05,Electronics,WS2812B RGB LED strip,114,LEDs (design target),5 V; strip density and exact installed count TBD,Target quantity,Cut into rows and connect data in sequence; verify length and mapping against CAD and firmware.
+PW-01,Power,External DC power supply,1,pc,5 V DC; 2 A previously specified for prototype; actual label TBD,Rating to verify,"Prototype supply, not a validated full-brightness rating; size for actual LED load and brightness limits."
+PW-02,Power,DC power input connector / lead,1,set,Connector type and polarity TBD,Confirmed,Brings external 5 V and GND to distribution board.
+WR-01,Wiring,Hook-up wire,as needed,set,Power and signal wire; gauge and lengths TBD,Confirmed,"Power rails, I2C, data and inter-row connections."
+WR-02,Wiring,Dupont / jumper connectors,as needed,set,Header pitch and exact quantities TBD,Confirmed,Detachable board connections.
+WR-03,Wiring,LED matrix connector lead,1,set,"3 conductors: +5 V, GND, data; connector series TBD",Confirmed,Verify pinout and polarity before connecting.
+ME-01,Mechanical,Front word panel,1,pc,3D-printed; V2 red; CAD dimensions per project files,Confirmed,Letter cutouts form the clock face.
+ME-02,Mechanical,LED carrier / base,1,pc,3D-printed; dimensions per project files,Confirmed,Supports LED rows and alignment.
+ME-03,Mechanical,Rear enclosure / back panel,1,pc,3D-printed; V2 red; dimensions per project files,Confirmed,Houses electronics and mounting points.
+ME-04,Mechanical,Screws / fasteners,as needed,set,"Thread, length and quantity TBD",Confirmed,"Secure panels, carrier and electronics."
+ME-05,Mechanical,Brass threaded inserts,as needed,set,Heat-set inserts; thread and quantity TBD,Confirmed,Enclosure mounting points.
+ME-06,Mechanical,Diffuser / optical spacing elements,optional,set,Material and dimensions TBD,Optional,Not established as installed in V2; for optical refinement if needed.
+CO-01,Consumables,Solder,as needed,—,Alloy and diameter TBD,Confirmed,LED strip joints and passive distribution board.
+CO-02,Consumables,Electrical insulation tape,as needed,—,Electrical-grade tape,Confirmed,Temporary insulation and cable retention.
+CO-03,Consumables,3D-printing filament,as needed,g,"Polymer, mass and print settings TBD",Confirmed,Material for the three printed parts; do not count as additional assembled parts.

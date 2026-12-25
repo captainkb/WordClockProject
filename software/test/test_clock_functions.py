@@ -23,16 +23,22 @@ class TestTimeToWords:
         assert words_for_time(6, 30) == ["IT", "IS", "HALF", "PAST", "SIX", "AM"]
 
         # Test case 4: 9:45 PM
-        assert words_for_time(21, 45) == ["IT", "IS", "QUARTER", "TO", "TEN", "PM"]
+        assert words_for_time(21, 45) == ["IT", "IS", "QUARTER", "TO", "TEN_HOUR", "PM"]
   
         # Test case 5: 10:50 PM
-        assert words_for_time(22, 50) == ["IT", "IS", "TEN", "TO", "ELEVEN", "PM"]
+        assert words_for_time(22, 50) == ["IT", "IS", "TEN", "TO", "ELEVEN_HOUR", "PM"]
 
         # Test case 6: 1:05 AM
         assert words_for_time(1, 5) == ["IT", "IS", "FIVE", "PAST", "ONE", "AM"]
 
         # Test case 7: 11:55 PM
         assert words_for_time(23, 55) == ["IT", "IS", "FIVE", "TO", "TWELVE", "PM"]
+
+        # Test case 8: 10:10 PM
+        assert words_for_time(22, 10) == ["IT", "IS", "TEN", "PAST", "TEN_HOUR", "PM"]
+
+        # Test case 9: 5:00 AM uses the dedicated hour LEDs
+        assert words_for_time(5, 0) == ["IT", "IS", "FIVE_HOUR", "OCLOCK", "AM"]
 
 class TestTimeToWordsEdgeCases:
     def test_edge_cases(self):

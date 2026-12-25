@@ -32,13 +32,13 @@ HOUR_WORDS = {
     2: "TWO",
     3: "THREE",
     4: "FOUR",
-    5: "FIVE",
+    5: "FIVE_HOUR",
     6: "SIX",
     7: "SEVEN",
     8: "EIGHT",
     9: "NINE",
-    10: "TEN",
-    11: "ELEVEN",
+    10: "TEN_HOUR",
+    11: "ELEVEN_HOUR",
 }
 
 MINUTE_WORDS = {

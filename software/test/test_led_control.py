@@ -30,3 +30,12 @@ class TestLedControl:
         led_control.show_word(strip, "QUARTER")
         for index in led_control.WORD_LEDS["QUARTER"]:
             assert strip.leds[index] == led_control.LED_COLOR
+
+        # Test showing the phrase "IT IS TEN PAST TEN PM" with separate hour LEDs
+        phrase = ["IT", "IS", "TEN", "PAST", "TEN_HOUR", "PM"]
+        led_control.show_phrase(strip, phrase)
+        for word in phrase:
+            for index in led_control.WORD_LEDS[word]:
+                assert strip.leds[index] == led_control.LED_COLOR
+                print(f"LED at index {index} for word '{word}' is correctly set to {led_control.LED_COLOR}.")
+                assert index < led_control.LED_COUNT

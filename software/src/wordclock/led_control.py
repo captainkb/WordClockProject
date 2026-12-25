@@ -43,13 +43,14 @@ WORD_LEDS = {
     "EIGHT": [84, 85, 86, 87, 88],
     "SEVEN": [89, 90, 91, 92, 93],
     "TWELVE": [94, 95, 96, 97, 98, 99],
+    "TEN_HOUR": [108, 109, 110],
     "OCLOCK": [100, 101, 102, 103, 104, 105],
 }
 
 
 
 LED_PIN = 16              # GPIO number connected to the command wire of the LED strip
-LED_COUNT = 106           # total number of LEDs on the board
+LED_COUNT = 111           # total number of LEDs on the board
 LED_COLOR = (20, 20, 20)  
 WORD_PULSE_MS = 300        # pulse rate for the words lighting up
 REPEAT_INTERVAL_MS = 10000 # repeat interval of the lighting sequence

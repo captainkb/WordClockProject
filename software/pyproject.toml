@@ -9,3 +9,7 @@ description = "Python utilities for the word clock project"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+pythonpath = ["src"]

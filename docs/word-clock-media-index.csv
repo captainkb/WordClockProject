@@ -17,3 +17,5 @@ IMG_2188.jpeg,second-faceplate.jpg,Red letter faceplate during testing,12 Dec: s
 IMG_2190.jpeg,illuminated-faceplate.jpg,Powered red faceplate with illuminated characters,12 Dec: second-prototype integration/testing,Visual match and adjacent video numbering; exact date unknown
 IMG_2186.mov,led-test-video-frame.jpg,LED matrix during powered test (video still),12 Dec: second-prototype integration/testing,Apple QuickTime capture metadata: 2026-12-12 13:23:27 +01:00
 IMG_2187.mov,faceplate-test-video-frame.jpg,Red faceplate during test (video still),12 Dec: second-prototype integration/testing,Apple QuickTime capture metadata: 2026-12-12 13:23:45 +01:00
+09172D98-14A2-4BF1-AB81-71F6B652ADBD.png,voltage-drop-fault-location.png,Circled defective inter-LED solder connection before repair,24 Dec: voltage-drop investigation and repair,Date from project owner repair report; capture timestamp not verified
+CDEF6A84-9A0F-45ED-97A5-14CBC80FEE9D.png,voltage-drop-repaired-joint.png,Powered red LED carrier with circled repaired joint,24 Dec: voltage-drop investigation and repair,Date from project owner repair report; capture timestamp not verified

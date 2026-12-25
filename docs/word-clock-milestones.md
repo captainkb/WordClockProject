@@ -18,13 +18,14 @@ The objective is to learn through the complete development journey, rather than 
 | 26 NOV | **First housing assembly** — Assembled the housing without integrated LEDs. |
 | 01 DEC | **Integration review** — Checked electronics fit in the first housing and identified changes for the second prototype. |
 | 11 DEC | **Second prototype** — Printed the revised prototype using integration lessons. |
-| 12 DEC | **Integration & open challenges** — Powered LED and faceplate tests recorded on video. Voltage drop / colour shift and possible word-display algorithm issues remain open. |
+| 12 DEC | **Integration & open challenges** — Powered LED and faceplate tests recorded on video. Voltage drop / colour shift and possible word-display algorithm issues were identified. |
+| 24 DEC | **Voltage-drop fault isolation & repair** — Powered the clock, measured the voltage at successive LED connections (down to 2.4 V), localized a defective inter-LED solder joint and repaired it. Voltage at the repaired connection restored to 5.0 V (+2.6 V); full-load validation pending. |
 
 ## Photographic evidence
 
 Milestone dates are from the project log. JPEG capture times are unavailable in the uploaded copies. Images are grouped by visible content and, where useful, sequential filenames; assignments are not exact capture-date claims. The CAD screen shows Sunday 22 November (2026 inferred from context). Both video recording dates are verified from the original Apple QuickTime creation-date field. The general container creation-time field instead shows 13 December and is not used as the recording date.
 
-All included JPEGs and video stills are metadata-free publication copies. Original videos are not included.
+The earlier JPEGs and video stills are metadata-free publication copies. Original videos are not included. The two 24 December PNG photographs were supplied by the project owner; the date follows the repair report.
 
 
 ### 6–8 Nov: early LED prototype (related evidence)
@@ -123,9 +124,38 @@ All included JPEGs and video stills are metadata-free publication copies. Origin
 *Red faceplate during test (video still). Apple QuickTime capture metadata: 2026-12-12 13:23:45 +01:00. Source: `IMG_2187.mov`.*
 
 
+### 24 Dec: voltage-drop investigation and repair
+
+**Problem.** During integration, voltage drop was identified along the WS2812B LED assembly. The measured voltage fell to **2.4 V** at the faulty section before repair (project owner report). The nominal LED supply is 5 V; the actual upstream voltage was not recorded, so the exact voltage difference across the joint is not established.
+
+**Diagnostic method (performed by the project owner).**
+
+1. Connect the clock to its power source.
+2. With the LED assembly powered, systematically measure the voltage at every successive LED connection.
+3. Identify the connection where the voltage drops, isolating the fault to the interconnection between two LEDs.
+4. Repair the defective solder joint.
+
+**Root cause:** A defective inter-LED solder joint, consistent with excess connection resistance. The individual affected supply pad (+5 V or GND) was not specified.
+
+**Result:** The project owner measured **5.0 V** at the same connection after repair, compared with **2.4 V** before repair. This is a recovery of **2.6 V**, restoring the measured voltage to the nominal 5 V supply. The immediate repair check passed; the wider load test remains pending. The repaired assembly is pictured powered. The photographs record the location and repair, not quantitative voltage measurements.
+
+![Before repair: marked defective solder connection](images/word-clock/voltage-drop-fault-location.png)
+
+*Before repair — the white circle marks the identified inter-LED solder connection.*
+
+![After repair: powered assembly with marked repaired connection](images/word-clock/voltage-drop-repaired-joint.png)
+
+*After repair — the white circle marks the reworked area on the powered LED carrier.*
+
+**Pending validation and lessons learned.**
+
+- Repeat voltage measurements at the power input, immediately before and after the repaired connection, and at the final LED.
+- Check voltage stability and colour consistency at the maximum intended brightness within the power supply and wiring current ratings.
+- Record the measured supply voltage, LED pattern, brightness and voltage readings during the full intended-load test. The repair check already demonstrated recovery from 2.4 V to 5.0 V at the same connection.
+- Inspect and electrically check solder interconnections before final diffuser installation.
+
 ## Open issues
 
-- LED voltage drop and associated colour shifts: under investigation.
-- Potential word-display algorithm issues: under investigation.
+- LED voltage-drop fault: resolved at the repaired connection (2.4 V before, 5.0 V after). Broader validation under maximum intended load and confirmation of colour consistency remain pending.
+- Potential word-display algorithm issues: still under investigation.
 
-Neither issue is marked resolved.

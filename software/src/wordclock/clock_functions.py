@@ -28,15 +28,15 @@ from .led_control import (
 
 
 HOUR_WORDS = {
-    1: "ONE",
-    2: "TWO",
-    3: "THREE",
-    4: "FOUR",
+    1: "ONE_HOUR",
+    2: "TWO_HOUR",
+    3: "THREE_HOUR",
+    4: "FOUR_HOUR",
     5: "FIVE_HOUR",
-    6: "SIX",
-    7: "SEVEN",
-    8: "EIGHT",
-    9: "NINE",
+    6: "SIX_HOUR",
+    7: "SEVEN_HOUR",
+    8: "EIGHT_HOUR",
+    9: "NINE_HOUR",
     10: "TEN_HOUR",
     11: "ELEVEN_HOUR",
 }
@@ -64,7 +64,7 @@ def words_for_time(hour, minute):
         display_hour = (display_hour + 1) % 12
         words.append("TO")       
 
-    words.append("TWELVE" if display_hour == 0 else HOUR_WORDS[display_hour])
+    words.append("TWELVE_HOUR" if display_hour == 0 else HOUR_WORDS[display_hour])
     if spoken_minutes == 0:
         words.append("OCLOCK")
     words.append("AM" if hour < 12 else "PM")

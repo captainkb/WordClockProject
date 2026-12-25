@@ -1,0 +1,10 @@
+{
+    "python.testing.pytestArgs": [
+        "-s",
+        "-c",
+        "software/pyproject.toml",
+        "software/test"
+    ],
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestEnabled": false
+}

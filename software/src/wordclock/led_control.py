@@ -24,10 +24,10 @@ WORD_LEDS = {
     "IS": [3, 4],
     "AM": [7, 8],
     "PM": [9, 10],
-    "A": [11],
+    "A": [21],
     "QUARTER": [19, 18, 17, 16, 15, 14, 13],
     "TWENTY": [22, 23, 24, 25, 26, 27],
-    "FIVE": [28, 29, 30, 31, 32],
+    "FIVE": [28, 29, 30, 31],
     "TO": [33, 34],
     "TEN": [38, 37, 36],
     "HALF": [43, 42, 41, 40],
@@ -37,20 +37,20 @@ WORD_LEDS = {
     "SIX_HOUR": [62, 61, 60],
     "ONE_HOUR": [65, 64, 63],
     "FOUR_HOUR": [66, 67, 68, 69],
-    "FIVE_HOUR": [70, 71, 72, 73, 74],
-    "TWO_HOUR": [75, 76, 77],
-    "ELEVEN_HOUR": [78, 79, 80, 81, 82, 83],
-    "EIGHT_HOUR": [84, 85, 86, 87, 88],
-    "SEVEN_HOUR": [89, 90, 91, 92, 93],
-    "TWELVE_HOUR": [94, 95, 96, 97, 98, 99],
-    "TEN_HOUR": [108, 109, 110],
-    "OCLOCK": [100, 101, 102, 103, 104, 105],
+    "FIVE_HOUR": [70, 71, 72, 73],
+    "TWO_HOUR": [74, 75, 76],
+    "ELEVEN_HOUR": [77, 78, 79, 80, 81, 82],
+    "EIGHT_HOUR": [83, 84, 85, 86, 87],
+    "SEVEN_HOUR": [88, 89, 90, 91, 92],
+    "TWELVE_HOUR": [93, 94, 95, 96, 97, 98],
+    "TEN_HOUR": [107, 108, 109],
+    "OCLOCK": [99, 100, 101, 102, 103, 104],
 }
 
 
 
 LED_PIN = 16              # GPIO number connected to the command wire of the LED strip
-LED_COUNT = 111           # total number of LEDs on the board
+LED_COUNT = 110           # total number of LEDs on the board
 LED_COLOR = (20, 20, 20)  
 WORD_PULSE_MS = 300        # pulse rate for the words lighting up
 REPEAT_INTERVAL_MS = 10000 # repeat interval of the lighting sequence
